@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="piggy-bank"/>
+        <attribute name="authors" value="SupUser"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-14 08:16:20 "/>
+        <attribute name="created" value="U3VwVXNlcjtTSEFET1ctUEM7MjAyNi0xMi0xNDsiMDY6MTM6NDQgIjsyNTY0"/>
+        <attribute name="edited" value="U3VwVXNlcjtTSEFET1ctUEM7MjAyNi0xMi0xNDsiMDg6MTY6MjAgIjszOzI2NzM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="goal" type="Integer" array="False" size=""/>
+            <declare name="saved" type="Integer" array="False" size=""/>
+            <declare name="payment" type="Integer" array="False" size=""/>
+            <declare name="month" type="Integer" array="False" size=""/>
+            <input variable="goal"/>
+            <input variable="saved"/>
+            <input variable="payment"/>
+            <assign variable="month" expression="1"/>
+            <assign variable="saved" expression="saved + payment"/>
+            <output expression="&quot;&#1084;&#1077;&#1089;&#1103;&#1094; &quot; &amp; month &amp; &quot; : &quot; &amp; saved" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
