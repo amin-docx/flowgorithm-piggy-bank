@@ -4,10 +4,10 @@
         <attribute name="name" value="piggy-bank"/>
         <attribute name="authors" value="SupUser"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-22 03:29:55 "/>
+        <attribute name="saved" value="2026-12-22 03:44:47 "/>
         <attribute name="created" value="U3VwVXNlcjtTSEFET1ctUEM7MjAyNi0xMi0xNDsiMDY6MTM6NDQgIjsyNTY0"/>
         <attribute name="edited" value="U3VwVXNlcjtTSEFET1ctUEM7MjAyNi0xMi0xNjsiMDU6NTA6NDIgIjs0OzI2NzU="/>
-        <attribute name="edited" value="SXNoYW5rdWxvdi1BbWluam9uO1BDLTA3OzIwMjYtMTItMjI7IjAzOjI5OjU1ICI7MjszNDIx"/>
+        <attribute name="edited" value="SXNoYW5rdWxvdi1BbWluam9uO1BDLTA3OzIwMjYtMTItMjI7IjAzOjQ0OjQ3ICI7MzszNDIw"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -49,11 +49,11 @@
                             </then>
                             <else/>
                         </if>
-                        <output expression="&quot;&#1052;&#1077;&#1089;&#1103;&#1094;&quot; &amp; month &amp; &quot;:&quot; &amp; saved" newline="True"/>
+                        <output expression="&quot;&#1052;&#1077;&#1089;&#1103;&#1094; &quot; &amp; month  &amp; &quot;:&quot;  &amp;  saved" newline="True"/>
                     </while>
                     <if expression="saved &gt;= goal">
                         <then>
-                            <output expression="&quot;&#1062;&#1077;&#1083;&#1100; &#1076;&#1086;&#1089;&#1090;&#1080;&#1075;&#1085;&#1091;&#1090;&#1072; &#1079;&#1072;&quot; &amp; month &amp;&quot; &#1084;&#1077;&#1089;., &#1074; &#1082;&#1086;&#1087;&#1080;&#1083;&#1082;&#1077; &quot; &amp; saved" newline="True"/>
+                            <output expression="&quot;&#1062;&#1077;&#1083;&#1100; &#1076;&#1086;&#1089;&#1090;&#1080;&#1075;&#1085;&#1091;&#1090;&#1072; &#1079;&#1072; &quot; &amp; month &amp; &quot; &#1084;&#1077;&#1089;. , &#1074; &#1082;&#1086;&#1087;&#1080;&#1083;&#1082;&#1077; &quot; &amp; saved" newline="True"/>
                         </then>
                         <else>
                             <output expression="&quot;&#1079;&#1072; 5 &#1083;&#1077;&#1090; &#1085;&#1077; &#1085;&#1072;&#1082;&#1086;&#1087;&#1080;&#1090;&#1100; &quot;" newline="True"/>
