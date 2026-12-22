@@ -4,10 +4,10 @@
         <attribute name="name" value="piggy-bank"/>
         <attribute name="authors" value="SupUser"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-16 05:50:42 "/>
+        <attribute name="saved" value="2026-12-22 03:29:55 "/>
         <attribute name="created" value="U3VwVXNlcjtTSEFET1ctUEM7MjAyNi0xMi0xNDsiMDY6MTM6NDQgIjsyNTY0"/>
-        <attribute name="edited" value="SXNoYW5rdWxvdi1BbWluam9uO1BDLTA3OzIwMjYtMTItMTU7IjAzOjQyOjE0ICI7MTszNDEy"/>
         <attribute name="edited" value="U3VwVXNlcjtTSEFET1ctUEM7MjAyNi0xMi0xNjsiMDU6NTA6NDIgIjs0OzI2NzU="/>
+        <attribute name="edited" value="SXNoYW5rdWxvdi1BbWluam9uO1BDLTA3OzIwMjYtMTItMjI7IjAzOjI5OjU1ICI7MjszNDIx"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -16,16 +16,19 @@
             <declare name="saved" type="Integer" array="False" size=""/>
             <declare name="payment" type="Integer" array="False" size=""/>
             <declare name="month" type="Integer" array="False" size=""/>
+            <output expression="&quot;&#1074;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1094;&#1077;&#1083;&#1100;&quot;" newline="True"/>
             <input variable="goal"/>
             <while expression="goal &lt;= 0">
                 <output expression="&quot;&#1085;&#1091;&#1078;&#1085;&#1086; &#1095;&#1080;&#1089;&#1083;&#1086; &#1073;&#1086;&#1083;&#1100;&#1096;&#1077; 0&quot;" newline="True"/>
                 <input variable="goal"/>
             </while>
+            <output expression="&quot;&#1074;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1089;&#1082;&#1086;&#1083;&#1100;&#1082;&#1086; &#1093;&#1088;&#1072;&#1085;&#1080;&#1090;&#1089;&#1103; &#1074; &#1082;&#1086;&#1087;&#1080;&#1083;&#1082;&#1077;&quot;" newline="True"/>
             <input variable="saved"/>
             <while expression="saved &lt;0">
                 <output expression="&quot;&#1085;&#1091;&#1078;&#1085;&#1086; &#1095;&#1080;&#1089;&#1083;&#1086; 0 &#1080;&#1083;&#1080; &#1073;&#1086;&#1083;&#1100;&#1096;&#1077;&quot;" newline="True"/>
                 <input variable="saved"/>
             </while>
+            <output expression="&quot;&#1074;&#1074;&#1077;&#1076;&#1080;&#1077; &#1077;&#1078;&#1077;&#1084;&#1077;&#1089;&#1077;&#1095;&#1085;&#1099;&#1081; &#1087;&#1083;&#1072;&#1090;&#1105;&#1078;&quot;" newline="True"/>
             <input variable="payment"/>
             <while expression="payment &lt;= 0">
                 <output expression="&quot;&#1085;&#1091;&#1078;&#1085;&#1086; &#1095;&#1080;&#1089;&#1083;&#1086; &#1073;&#1086;&#1083;&#1100;&#1096;&#1077; 0&quot;" newline="True"/>
